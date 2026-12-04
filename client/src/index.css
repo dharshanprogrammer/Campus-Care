@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased transition-colors duration-150 selection:bg-cobalt-600 selection:text-white bg-slate-50 text-slate-900 dark:bg-obsidian-950 dark:text-slate-100;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11", "ss01";
+  }
+
+  /* Refined high-density focus rings */
+  *:focus-visible {
+    @apply outline-none ring-2 ring-cobalt-500/60 ring-offset-1 ring-offset-white dark:ring-offset-obsidian-950;
+  }
+}
+
+/* Industrial Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #1e293b;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Enterprise Precision Panels */
+.enterprise-panel {
+  background: #ffffff;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.04);
+}
+
+.dark .enterprise-panel {
+  background: #0c111c;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.45);
+}
+
+/* Precision Top-Gleam for Cards */
+.enterprise-card {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.dark .enterprise-card {
+  background: #0c111c;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.dark .enterprise-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(96, 165, 250, 0.25), transparent);
+  border-top-left-radius: inherit;
+  border-top-right-radius: inherit;
+}
+
+.enterprise-card:hover {
+  border-color: #94a3b8;
+}
+
+.dark .enterprise-card:hover {
+  border-color: rgba(96, 165, 250, 0.3);
+}
+
+/* Engineering Blueprint Microgrid */
+.bg-grid-blueprint {
+  background-image: radial-gradient(rgba(148, 163, 184, 0.18) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.dark .bg-grid-blueprint {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Telemetry Badge */
+.telemetry-chip {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  letter-spacing: -0.02em;
+}

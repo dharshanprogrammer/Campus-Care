@@ -1,0 +1,8 @@
+# Slim runtime dependencies for fast, low-memory online deployment
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+scikit-learn>=1.5.0
+numpy>=1.26.0
+joblib>=1.4.0
+python-dotenv>=1.0.1
