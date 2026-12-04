@@ -56,7 +56,7 @@ services:
         fromService:
           type: web
           name: campuscare-ml
-          property: url
+          envVarKey: RENDER_EXTERNAL_URL
 
   # 3. React + Vite Frontend Static Site
   - type: web
@@ -70,7 +70,7 @@ services:
         fromService:
           type: web
           name: campuscare-api
-          property: url
+          envVarKey: RENDER_EXTERNAL_URL
       - key: VITE_ENABLE_DEMO_LOGIN
         value: "true"
     routes:
