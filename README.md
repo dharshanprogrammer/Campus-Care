@@ -7,7 +7,7 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
-> **Machine Learning Laboratory Capstone Project**  
+> **Machine Learning  Capstone Project**  
 > **Author:** Dharshan S  
 > **Institution:** Department of Computer Science & Engineering 
 ---
