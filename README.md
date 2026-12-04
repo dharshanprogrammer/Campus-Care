@@ -9,8 +9,7 @@
 
 > **Machine Learning Laboratory Capstone Project**  
 > **Author:** Dharshan S  
-> **Institution:** Department of Computer Science & Engineering / AI & DS
-
+> **Institution:** Department of Computer Science & Engineering 
 ---
 
 ## Overview
